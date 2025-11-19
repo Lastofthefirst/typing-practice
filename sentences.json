@@ -1,0 +1,102 @@
+[
+  {
+    "id": "sentence-1",
+    "text": "The cat sat on the mat.",
+    "difficulty": 0,
+    "score": -599,
+    "wordCount": 6,
+    "averageWordLength": 3,
+    "commonBigramPercentage": 81.81818181818183,
+    "readabilityScore": 116.14500000000001
+  },
+  {
+    "id": "sentence-7",
+    "text": "The sun rises in the east.",
+    "difficulty": 1,
+    "score": 381,
+    "wordCount": 6,
+    "averageWordLength": 3.5,
+    "commonBigramPercentage": 85.71428571428571,
+    "readabilityScore": 102.045
+  },
+  {
+    "id": "sentence-18",
+    "text": "Many fish live in the water.",
+    "difficulty": 1,
+    "score": 383,
+    "wordCount": 6,
+    "averageWordLength": 3.8333333333333335,
+    "commonBigramPercentage": 68.75,
+    "readabilityScore": 87.94500000000002
+  },
+  {
+    "id": "sentence-20",
+    "text": "They have wings and feathers.",
+    "difficulty": 1,
+    "score": 408,
+    "wordCount": 5,
+    "averageWordLength": 5,
+    "commonBigramPercentage": 68.42105263157895,
+    "readabilityScore": 100.24000000000002
+  },
+  {
+    "id": "sentence-39",
+    "text": "The classroom has many desks.",
+    "difficulty": 1,
+    "score": 487,
+    "wordCount": 5,
+    "averageWordLength": 5,
+    "commonBigramPercentage": 52.63157894736842,
+    "readabilityScore": 83.32000000000004
+  },
+  {
+    "id": "sentence-17",
+    "text": "The ocean is deep and blue.",
+    "difficulty": 1,
+    "score": 510,
+    "wordCount": 6,
+    "averageWordLength": 3.6666666666666665,
+    "commonBigramPercentage": 60,
+    "readabilityScore": 102.045
+  },
+  {
+    "id": "sentence-38",
+    "text": "They support you when times are tough.",
+    "difficulty": 1,
+    "score": 513,
+    "wordCount": 7,
+    "averageWordLength": 4.571428571428571,
+    "commonBigramPercentage": 54.166666666666664,
+    "readabilityScore": 90.95857142857145
+  },
+  {
+    "id": "sentence-8",
+    "text": "It sets in the west every evening.",
+    "difficulty": 1,
+    "score": 531,
+    "wordCount": 7,
+    "averageWordLength": 4,
+    "commonBigramPercentage": 65,
+    "readabilityScore": 66.7871428571429
+  },
+  {
+    "id": "sentence-24",
+    "text": "Children love to swing and slide there.",
+    "difficulty": 1,
+    "score": 536,
+    "wordCount": 7,
+    "averageWordLength": 4.714285714285714,
+    "commonBigramPercentage": 64,
+    "readabilityScore": 103.04428571428575
+  },
+  {
+    "id": "sentence-36",
+    "text": "It helps you stay healthy and fit.",
+    "difficulty": 1,
+    "score": 556,
+    "wordCount": 7,
+    "averageWordLength": 4,
+    "commonBigramPercentage": 60,
+    "readabilityScore": 103.04428571428575
+  }
+]
